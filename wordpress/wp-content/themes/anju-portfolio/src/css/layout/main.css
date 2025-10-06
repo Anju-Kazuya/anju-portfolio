@@ -1,0 +1,216 @@
+html {
+    scroll-behavior: smooth;
+  }
+
+/* -------------------about------------------ */
+.l-main__about {
+    padding: 8em 5em 14rem;
+}
+
+.l-main__about--wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 15rem;
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity .8s ease, transform .8s ease;
+    will-change: opacity, transform;
+}
+
+.l-main__about--title {
+    margin-bottom: 2.5em;
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity .8s ease, transform .8s ease;
+    will-change: opacity, transform;
+}
+
+.l-main__about--title.is-visible, .l-main__about--wrapper.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.l-main__about--name {
+    letter-spacing: 3px;
+    font-size: 1.5rem;
+}
+
+.l-main__about--description {
+    font-size: 14px;
+}
+
+.l-main__about--profile {
+    width: 20em;
+}
+
+.l-main__about--text {
+    width: 44%;
+    margin-left: 3%;
+    line-height: 2;
+}
+
+/* -------------------works------------------ */
+.l-main__works {
+    background-color: var(--gray);
+    padding: 8em 5em 5em;
+    width: 100%;
+    position: relative;
+    z-index: 99;
+}
+
+.l-main__works--wrapper {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity .8s ease, transform .8s ease;
+    will-change: opacity, transform;
+}
+
+.l-main__works--wrapper.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.l-main__works--container {
+    display: grid; 
+    gap: 40px;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.l-main__works--title {
+    margin-bottom: 2.5em;
+}
+
+.l-main__works--name {
+    margin-bottom: 2em;
+}
+
+.l-main__works--role {
+    margin-bottom: 0.5em;
+}
+
+.l-main__works--roleDescription {
+    margin-bottom: 2em;
+}
+
+.l-main__works--img {
+    width: 100%;
+    margin-bottom: 1.5em;
+}
+
+/* -------------------contact------------------ */
+.l-main__contact {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity .8s ease, transform .8s ease;
+    will-change: opacity, transform;
+}
+
+.l-main__contact.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.l-main__contact--text {
+    text-align: center;
+}
+
+.l-main__contact {
+    padding: 8em 5em 5em;
+}
+
+.l-main__contact--title {
+    margin-bottom: 2.5em;
+}
+
+.l-main__form {
+    margin: 0 auto;
+    max-width: 800px;
+    width: 65%;
+}
+
+@media screen and (max-width: 769px) {
+
+    .l-main__about {
+        padding: 8em 5em 14em;
+    }
+
+    .l-main__about--wrapper {
+        flex-direction: column;
+        padding-top: 9rem;
+        position: relative;
+        z-index: 1;
+    }
+
+    .l-main__about--text {
+        width: 65%;
+    }
+
+    .l-main__form {
+        width: 95%;
+    }
+}
+
+@media  screen and (max-width: 550px) {
+    .l-main__about {
+        padding: 8em 1em 14em;
+    }
+
+    .l-main__about--title {
+        margin-left: 4rem;
+    }
+}
+
+@media  screen and (max-width: 430px) {
+    .l-main__about--title {
+        margin-left: 4rem;
+    }
+
+    .l-main__about {
+        padding: 6em 1.5em 14em;
+    }
+
+    .l-main__about--text {
+        width: 100%;
+    }
+
+    .l-main__about--title {
+        margin-left: 0;
+    }
+
+    .l-main__about--name {
+        font-size: 1.2rem;
+    }
+
+    .l-main__works {
+        padding: 6em 1.5em 5em;
+    }
+
+    .l-main__works--wrapper {
+        letter-spacing: 1px;
+    }
+
+    .l-main__works--container {
+        gap: 64px;
+    }
+
+    .l-main__works--roleDescription, .l-main__works--description {
+        font-size: 0.875rem;
+    }
+
+    .l-main__contact {
+        padding: 6em 1.5em 5em;
+    }
+
+    .l-main__contact--wrapper {
+        letter-spacing: 1px;
+    }
+
+    .l-main__contact--text {
+        text-align: left;
+    }
+
+    .l-main__form {
+        width: 100%;
+    }
+}

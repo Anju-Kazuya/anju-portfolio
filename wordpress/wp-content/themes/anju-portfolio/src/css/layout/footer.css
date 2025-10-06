@@ -1,0 +1,28 @@
+.l-footer__wrapper {
+    display: flex;
+    align-items: center;
+    height: 12rem;
+    padding: 0 5rem;
+    width: 100%;
+    background-color: var(--yellow);
+    justify-content: space-between;
+}
+
+.l-footer__text {
+    font-weight: bold;
+    color: #fff;
+    font-size: 2rem;
+    letter-spacing: 1px;
+}
+
+.l-footer__copyRight {
+    color: #fff;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+}
+
+@media  screen and (max-width: 430px) {
+    .l-footer__wrapper {
+        padding: 0 1.5rem;
+    }
+}

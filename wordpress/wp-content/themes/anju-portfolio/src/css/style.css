@@ -1,0 +1,15 @@
+/* style.css */
+        /* Foundation - variable */
+        @import "foundation/reset.css";
+        @import "foundation/variable.css";
+
+        /* Layout */
+        @import "layout/header.css";
+        @import "layout/main.css";
+        @import "layout/footer.css";
+
+        /* Object - Component */
+        @import "object/compornent.css";
+
+        /* Object - Project */
+        @import "object/project.css";
