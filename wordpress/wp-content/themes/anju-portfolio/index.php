@@ -3,7 +3,7 @@
 <head>
     <meta charset="<?php bloginfo('charset'); ?>">
     <link rel="stylesheet" href="https://unpkg.com/ress@4.0.0/dist/ress.min.css">
-    <link rel="stylesheet" href="<?php echo get_stylesheet_uri(); ?>/src/css/style.css">
+    <link rel="stylesheet" href="<?php echo get_template_directory_uri(); ?>/src/css/style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?php bloginfo('name'); ?></title>
     <?php wp_head(); ?>
